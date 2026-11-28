@@ -1853,3 +1853,7 @@ select {
   .ct-grid { grid-template-columns: 1fr; gap: 36px; }
   .ct-form { grid-template-columns: 1fr; }
 }
+
+/* nested client bullets in the Experience cards */
+.sx-ecard li ul { margin-top: 6px; padding-left: 16px; }
+.sx-ecard li ul li { margin-bottom: 4px; }
