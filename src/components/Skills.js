@@ -2,8 +2,8 @@ const skillGroups = [
   {
     title: "Front-End",
     skills: [
-      "React.js", "Redux", "React Router", "JavaScript", "HTML5",
-      "CSS3", "SASS", "Bootstrap 4", "Material UI", "AJAX / Fetch API",
+      "React.js", "JavaScript", "HTML5",
+      "CSS3", "SASS", "Bootstrap 4", "Material UI",
     ],
   },
   {
@@ -14,8 +14,8 @@ const skillGroups = [
   {
     title: "Tools & Platforms",
     skills: [
-      "Git", "GitHub", "npm", "Stripe", "PayPal",
-      "SEO Optimization", "Zoho Books", "Microsoft 365", "Data Reporting",
+      "Git", "GitHub", "Stripe", "PayPal",
+      "SEO Optimization", "Zoho Books", "Excel", "MS Word"," Google Sheets",
     ],
   },
   { title: "Languages", skills: ["Arabic (Native)", "English (Fluent)"] },
