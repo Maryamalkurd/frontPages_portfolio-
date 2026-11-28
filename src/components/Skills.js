@@ -15,8 +15,7 @@ const skillGroups = [
     title: "Tools & Platforms",
     skills: [
       "Git", "GitHub", "Stripe", "PayPal",
-      "SEO Optimization", "Zoho Books", "Excel", "MS Word"," Google Sheets",
-    ],
+      "SEO Optimization", "Zoho Books", "Excel", "MS Word"," Google Sheets"],
   },
   { title: "Languages", skills: ["Arabic (Native)", "English (Fluent)"] },
 ];
