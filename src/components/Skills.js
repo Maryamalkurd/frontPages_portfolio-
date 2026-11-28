@@ -8,7 +8,7 @@ const skillGroups = [
   },
   {
     title: "Back-End",
-    skills: ["Node.js", "Express.js", "REST APIs", "PHP", "Python", "Java"],
+    skills: ["Node.js", "Express.js", "PHP", "Python", "Java"],
   },
   { title: "Databases", skills: ["PostgreSQL", "MongoDB","MySQL"] },
   {
