@@ -1,45 +1,56 @@
-// A point is either a plain string or { client, place?, text } (the client name gets highlighted).
+// A point is either a plain string or { client, place, items: [...] } (client name is highlighted).
 const freelance = {
   role: "Freelance Full-Stack Developer",
   company: "Self-employed · Remote",
   period: "June 2020 – Present",
   points: [
-    "Delivered full-stack and front-end freelance work, building an end-to-end admin dashboard with React.js, Express.js and PostgreSQL, including auth, file uploads and role-based access, and converting client XD designs into pixel-accurate, responsive, SEO-optimized pages.",
+    "Delivered full-stack freelance web applications by translating client designs and business requirements into production-ready features using React.js, Express.js, and PostgreSQL.",
     {
       client: "Jade Rune Publishing",
-      text: "engineered and deployed three responsive, single-page websites, optimizing front-end assets to reduce page load time by 40% and contributing to a 25% increase in client inquiries, supporting business growth to 2,000+ transactions per month.",
+      place: "United States",
+      items: [
+        "Designed and deployed a web application using React.js, Express.js, and PostgreSQL for an independent publisher promoting world literature, featuring emerging talent in English and Spanish speaking writers.",
+        "Enhanced platform functionality and user experience to support the publication of 10,000+ emerging writers and poets, contributing to a 25% increase in inquiries and growth to 2,000+ monthly transactions.",
+      ],
     },
     {
       client: "Aesthetic Essential",
       place: "Republic of Georgia",
-      text: "developed a responsive React.js website for a beauty and cosmetics business, building the Home, Products, About and Contact pages to showcase a catalog of 600+ products, as the business reached 10,000 sales per month.",
+      items: [
+        "Developed a React.js website for a beauty and cosmetics business to showcase a catalog of 600+ products and the brand, contributing to monthly sales of 10,000+.",
+        "Strengthened the company’s online presence by improving SEO, website performance, and accessibility through lazy loading, Lighthouse-driven optimizations, and technical SEO enhancements, contributing to over 180,000 monthly visitors and supporting continued business growth.",
+      ],
     },
     {
       client: "Trackita Pty Ltd",
       place: "Australia",
-      text: "contributed to an open-source design system aligned with Storybook, collaborating with a community of 2,000+ developers to build and scale reusable React components for a product reaching 97.88M+ monthly installs.",
+      items: [
+        "Contributed to an internal design system used by 20+ engineering teams across both Australian government agencies and large private enterprises.",
+        "Built reusable UI components that standardized interfaces, reduced duplicated development effort, and accelerated delivery of consistent digital experiences across projects.",
+      ],
     },
   ],
 };
 
 const reach = {
-  role: "Remote Front-End Developer",
-  company: "Reach Online Company",
-  period: "Oct 2022 – Jan 2023",
+  role: "Front-End Developer",
+  company: "Reach Online Company · Remote",
+  period: "May 2021 – Sep 2021",
   points: [
-    "Developed 3+ landing pages for Google and Meta Ads campaigns, translating XD and Figma designs into responsive React.js interfaces using HTML and CSS, with cross-browser compatibility and web accessibility best practices aligned with WCAG guidelines.",
-    "Built a scalable admin dashboard with role-based access control for one Super Admin and unlimited Users, featuring authentication, file uploads and 3 analytics charts.",
-    "Implemented the front end of 2+ e-commerce websites with product catalogs, shopping carts and one-step checkout with PayPal and Stripe, supporting websites generating over $50K in revenue monthly.",
+    "Designed and developed 3+ high-converting landing pages for Google and Meta Ads campaigns by translating Figma and Adobe XD designs into responsive React.js interfaces, generating 12,000+ user clicks during campaign periods while ensuring cross-browser compatibility and WCAG-aligned accessibility.",
+    "Developed a scalable business management dashboard in TypeScript with Super Admin and unlimited user accounts, role-based access control, authentication handling 15,000+ requests, and file management supporting 1,000+ uploads.",
+    "Integrated three interactive analytical charts to track business production and month-over-month performance, which visualized a 60% increase in business growth and improved operational visibility and management reporting.",
+    "Developed an e-commerce front end with product catalogs, shopping carts, and one-step checkout integrated with PayPal and Stripe, supporting a platform generating $50,000+ USD in monthly revenue.",
   ],
 };
 
 const frystmat = {
-  role: "Business Coordinator and Software Engineer",
+  role: "Software Engineer and Business Coordinator",
   company: "Frystmat MENA Foods AB · Remote",
   period: "Oct 2021 – Apr 2024",
   points: [
-    "Reduced the time and effort required for reporting and performance tracking by half with custom Zoho Books workflows and a Zoho CRM function with an employee-facing UI that automatically generated reports from entered data. Enabled the CEO to monitor and evaluate employee performance, with the solution used by a 10-person team across Turkey, Sweden and remote locations.",
-    "Kept international clients updated on around 30 cargo shipments each month to avoid port charges of $300+ per day for each late shipment.",
+    "Reduced reporting and performance tracking time by 50% by developing custom Zoho Books workflows and a CRM function featuring an employee-facing UI to automate report generation, supporting a 10-person team across Turkey, Sweden, and the UAE.",
+    "Kept international clients updated on around 30 cargo shipments each month to avoid port charges of $300+ USD per day for each late shipment, by following up with suppliers, sending prompt status updates, and reporting operations to management.",
     "Trained and managed new employees, in person and remotely, by leading onboarding on company systems and workflows.",
   ],
 };
@@ -61,7 +72,12 @@ const JobCard = ({ job }) => (
           ) : (
             <li key={i}>
               <span className="sx-co">{pt.client}</span>
-              {pt.place ? ` (${pt.place})` : ""}: {pt.text}
+              {pt.place ? ` | ${pt.place}` : ""}
+              <ul>
+                {pt.items.map((it, k) => (
+                  <li key={k}>{it}</li>
+                ))}
+              </ul>
             </li>
           )
         )}
