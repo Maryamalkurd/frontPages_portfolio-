@@ -3,7 +3,7 @@ const skillGroups = [
     title: "Front-End",
     skills: [
       "React.js", "JavaScript", "HTML5",
-      "CSS3", "SASS", "Bootstrap 4", "Material UI",
+      "CSS3", "SASS", "Bootstrap 4", "Material UI","TypeScript"
     ],
   },
   {
