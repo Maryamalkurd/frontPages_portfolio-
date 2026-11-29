@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { HashLink } from "react-router-hash-link";
 
-const RESUME_URL = "/Mariam_Alkurd_CV.pdf"; // file lives in the public/ folder
+const RESUME_URL = "/Mariam_Alkurd_CV26.pdf"; // file lives in the public/ folder
 
 const links = [
   { id: "home", label: "Home" },
