@@ -110,7 +110,7 @@ export const projects = [
     "A user-to-user marketplace that connects buyers and sellers, allowing them to browse listings, publish ads, communicate in real time, exchange products or services, and complete transactions through an integrated payment checkout."
     tech: ["React Js", "Express Js","PostgreSQL"],
     imgUrl: projImg8,
-    repoUrl: "https://github.com/Maryamalkurd/RealTime_simple_chatApp",
+    repoUrl: "https://github.com/Maryamalkurd/kijijiCanda-copy",
     category: "second",
   },
 
