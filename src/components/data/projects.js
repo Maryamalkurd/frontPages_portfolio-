@@ -1,5 +1,5 @@
 import projImg1 from "../../assets/img/Landing page.png";
-import projImg2 from "../../assets/img/project-img2.png";
+import projImg2 from "../../assets/img/ChirpApp.jpg";
 import projImg3 from "../../assets/img/project-img3.png";
 import projImg4 from "../../assets/img/project-img4.png";
 import projImg5 from "../../assets/img/projectImg5.png";
@@ -39,13 +39,13 @@ export const projects = [
   },
   {
     id: 2,
-    title: "Portfolio Site",
-    description: "Full-stack development React js + Express js + PostgreSQL",
-    overview:
-      "This portfolio: a React front end with an Express and PostgreSQL back end for the contact form and data.",
-    tech: ["React", "Express", "PostgreSQL"],
-    imgUrl: projImg2,
-    repoUrl: "https://github.com/Maryamalkurd/Personal-Portfolio",
+    title: "Chirp Application",
+   description: "Full-stack social media application with React.js +TypeScript +TanStack Router + Tailwind",
+  overview:
+    "A full-stack social media application where users can create accounts, manage their profiles, publish and edit posts, like and repost content, and interact with other users. Built with React.js on the frontend and an Express.js + PostgreSQL backend to handle authentication, user data, and post management.",
+  tech: ["React.js", "TypeScript.js", "Tailwind"],
+  imgUrl: projImg2,
+    repoUrl: "https://github.com/Maryamalkurd/ChirpApp",
     category: "second",
   },
   {
