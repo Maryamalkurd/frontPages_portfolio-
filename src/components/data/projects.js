@@ -5,6 +5,7 @@ import projImg4 from "../../assets/img/project-img4.png";
 import projImg5 from "../../assets/img/projectImg5.png";
 import projImg6 from "../../assets/img/MEMCRM.png";
 import projImg7 from "../../assets/img/amazona1.png";
+import projImg8 from "../../assets/img/nearbyApp.png";
 
 // Tab keys must stay "first" | "second" | "third" (CSS targets them).
 export const tabs = [
@@ -99,6 +100,16 @@ export const projects = [
       "A simple real-time chat application where messages are delivered instantly using WebSockets.",
     tech: ["Node.js", "socket.io"],
     imgUrl: projImg5,
+    repoUrl: "https://github.com/Maryamalkurd/RealTime_simple_chatApp",
+    category: "second",
+  },
+   id: 8,
+    title: "Nearby Application",
+   description: "Full-stack marketplace with real-time chat + secure payment checkout",
+  overview:
+    "A user-to-user marketplace that connects buyers and sellers, allowing them to browse listings, publish ads, communicate in real time, exchange products or services, and complete transactions through an integrated payment checkout."
+    tech: ["React Js", "Express Js","PostgreSQL"],
+    imgUrl: projImg8,
     repoUrl: "https://github.com/Maryamalkurd/RealTime_simple_chatApp",
     category: "second",
   },
