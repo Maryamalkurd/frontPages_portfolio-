@@ -1,10 +1,10 @@
 import projImg1 from "../../assets/img/Landing page.png";
 import projImg2 from "../../assets/img/ChirpApp.jpg";
-import projImg3 from "../../assets/img/project-img3.png";
-import projImg4 from "../../assets/img/project-img4.png";
-import projImg5 from "../../assets/img/projectImg5.png";
-import projImg6 from "../../assets/img/MEMCRM.png";
-import projImg7 from "../../assets/img/amazona1.png";
+// import projImg3 from "../../assets/img/project-img3.png";
+// import projImg4 from "../../assets/img/project-img4.png";
+// import projImg5 from "../../assets/img/projectImg5.png";
+// import projImg6 from "../../assets/img/MEMCRM.png";
+// import projImg7 from "../../assets/img/amazona1.png";
 import projImg8 from "../../assets/img/nearbyApp.png";
 
 // Tab keys must stay "first" | "second" | "third" (CSS targets them).
@@ -42,7 +42,7 @@ export const projects = [
     title: "Chirp Application",
    description: "Full-stack social media application with React.js +TypeScript +TanStack Router + Tailwind",
   overview:
-    "A full-stack social media application where users can create accounts, manage their profiles, publish and edit posts, like and repost content, and interact with other users. Built with React.js on the frontend and an Express.js + PostgreSQL backend to handle authentication, user data, and post management.",
+   "A responsive social media platform inspired by Twitter, allowing users to create accounts, manage profiles, publish posts, like and repost content, and interact with other users through a familiar social networking experience.",
   tech: ["React.js", "TypeScript.js", "Tailwind"],
   imgUrl: projImg2,
     repoUrl: "https://github.com/Maryamalkurd/ChirpApp",
