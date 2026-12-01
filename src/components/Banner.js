@@ -20,7 +20,7 @@ export const Banner = () => {
               {({ isVisible }) => (
                 <div className={isVisible ? "animate__animated animate__fadeIn" : ""}>
                   <div className="hero-crumb">
-                    Computer Systems Engineer &nbsp;/&nbsp; Open to new projects
+                    Software Engineer &nbsp;/&nbsp; Open to new projects
                   </div>
                   <h1 className="hero-title">
                     Full-Stack
