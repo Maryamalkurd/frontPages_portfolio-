@@ -92,7 +92,7 @@ export const projects = [
     repoUrl: "https://github.com/Maryamalkurd/Ecommerce-website-with-nodejs",
     category: "second",
   },
-    {
+  {
     id: 7,
     title: "Real-Time Live Chat",
     description: "Real-time chat with socket.io + Node.js",
@@ -113,11 +113,10 @@ export const projects = [
     repoUrl: "https://github.com/Maryamalkurd/kijijiCanda-copy",
     category: "second",
   },
-];
 
   // ---- FREELANCE: replace this example with your real client project ----
   // {
-  //   id: 8,
+  //   id: 9,
   //   title: "Client Project Name",
   //   description: "One-line summary",
   //   overview: "What the client needed, what you built, the result.",
