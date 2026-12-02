@@ -1,6 +1,7 @@
 
 import projImg1 from "../../assets/img/Landing page.png";
 import projImg2 from "../../assets/img/ChirpApp.jpg";
+import projImg3 from "../../assets/img/HighnousDashboard.png";
 import projImg3 from "../../assets/img/project-img3.png";
 import projImg4 from "../../assets/img/project-img4.png";
 import projImg5 from "../../assets/img/projectImg5.png";
@@ -92,6 +93,9 @@ export const projects = [
       "CSS",
       "Recharts",
       "Lucide React",
+      imgUrl: projImg3,
+    liveUrl: "https://github.com/Maryamalkurd/Dashboard/tree/main",
+    category: "first",
     ],
     // Add the correct Highnous Dashboard image here.
     // imgUrl: highnousDashboardImg,
