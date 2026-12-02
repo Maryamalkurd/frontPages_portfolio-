@@ -1,4 +1,3 @@
-
 import projImg1 from "../../assets/img/nearbyApp.png";
 import projImg2 from "../../assets/img/ChirpApp.jpg";
 import projImg3 from "../../assets/img/Landing page.png";
@@ -8,10 +7,6 @@ import projImg6 from "../../assets/img/project-img4.png";
 import projImg7 from "../../assets/img/projectImg5.png";
 import projImg8 from "../../assets/img/MEMCRM.png";
 import projImg9 from "../../assets/img/amazona1.png";
-
-
-// Add the Highnous Dashboard image import here
-// after confirming its image filename and location.
 
 // Tab keys must stay "first" | "second" | "third" (CSS targets them).
 export const tabs = [
@@ -94,12 +89,9 @@ export const projects = [
       "CSS",
       "Recharts",
       "Lucide React",
-      imgUrl: projImg4,
-    liveUrl: "https://github.com/Maryamalkurd/Dashboard/tree/main",
-    category: "first",
     ],
-    // Add the correct Highnous Dashboard image here.
-    // imgUrl: highnousDashboardImg,
+    imgUrl: projImg4,
+    liveUrl: "https://github.com/Maryamalkurd/Dashboard/tree/main",
     category: "first",
   },
 
@@ -144,7 +136,7 @@ export const projects = [
 
   // 8. E-commerce Website
   {
-    id: 6,
+    id: 8,
     title: "E-commerce Website",
     description: "MERN stack e-commerce website, similar to Amazon",
     overview:
