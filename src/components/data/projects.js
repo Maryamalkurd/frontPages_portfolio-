@@ -2,11 +2,6 @@ import projImg1 from "../../assets/img/nearbyApp.png";
 import projImg2 from "../../assets/img/ChirpApp.png";
 import projImg3 from "../../assets/img/Landing page.png";
 import projImg4 from "../../assets/img/HighnousDashboard.png";
-import projImg5 from "../../assets/img/project-img3.png";
-import projImg6 from "../../assets/img/project-img4.png";
-import projImg7 from "../../assets/img/projectImg5.png";
-import projImg8 from "../../assets/img/MEMCRM.png";
-import projImg9 from "../../assets/img/amazona1.png";
 
 // Tab keys must stay "first" | "second" | "third" (CSS targets them).
 export const tabs = [
@@ -95,69 +90,4 @@ export const projects = [
     category: "first",
   },
 
-  // 5. Front-End Dashboard
-  {
-    id: 5,
-    title: "Front-End Dashboard",
-    description: "HTML + CSS + Bootstrap + JavaScript",
-    overview:
-      "An admin dashboard UI with cards, charts and a responsive sidebar layout.",
-    tech: ["HTML", "CSS", "Bootstrap", "JavaScript"],
-    imgUrl: projImg5,
-    liveUrl: "https://maryamalkurd.github.io/Dashboard/",
-    category: "first",
-  },
-
-  // 6. Control Panel Dashboard
-  {
-    id: 6,
-    title: "Control Panel Dashboard",
-    description: "HTML + CSS + JS + Bootstrap",
-    overview:
-      "A control panel style dashboard focused on clear information layout and responsive design.",
-    tech: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-    imgUrl: projImg6,
-    liveUrl: "https://maryamalkurd.github.io/Control-Panel/",
-    category: "first",
-  },
-
-  // 7. CRM System
-  {
-    id: 7,
-    title: "CRM System",
-    description: "Full-stack CRM website with PHP + MySQL",
-    overview:
-      "A full-stack customer relationship management system for managing customers and records, built with PHP and MySQL.",
-    tech: ["PHP", "MySQL"],
-    imgUrl: projImg7,
-    repoUrl: "https://github.com/Maryamalkurd/MEM_CRM",
-    category: "second",
-  },
-
-  // 8. E-commerce Website
-  {
-    id: 8,
-    title: "E-commerce Website",
-    description: "MERN stack e-commerce website, similar to Amazon",
-    overview:
-      "A fully-functional e-commerce website built with the MERN stack: product listing, cart, checkout and an admin side.",
-    tech: ["React", "Node.js", "Express", "MongoDB"],
-    imgUrl: projImg8,
-    repoUrl:
-      "https://github.com/Maryamalkurd/Ecommerce-website-with-nodejs",
-    category: "second",
-  },
-
-  // 9. Real-Time Live Chat
-  {
-    id: 9,
-    title: "Real-Time Live Chat",
-    description: "Real-time chat with socket.io + Node.js",
-    overview:
-      "A simple real-time chat application where messages are delivered instantly using WebSockets.",
-    tech: ["Node.js", "socket.io"],
-    imgUrl: projImg9,
-    repoUrl: "https://github.com/Maryamalkurd/RealTime_simple_chatApp",
-    category: "second",
-  },
 ];
