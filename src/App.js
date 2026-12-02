@@ -30,8 +30,8 @@ const Home = () => {
     <>
     <Banner />
    <Skills />
-   <Experience />
    <Projects />
+    <Experience />
    <Testimonials />
    <WhatIBring />
    <Contact />
