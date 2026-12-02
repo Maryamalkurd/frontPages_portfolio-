@@ -1,5 +1,5 @@
 import projImg1 from "../../assets/img/nearbyApp.png";
-import projImg2 from "../../assets/img/ChirpApp.jpg";
+import projImg2 from "../../assets/img/ChirpApp.png";
 import projImg3 from "../../assets/img/Landing page.png";
 import projImg4 from "../../assets/img/HighnousDashboard.png";
 import projImg5 from "../../assets/img/project-img3.png";
