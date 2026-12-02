@@ -86,7 +86,7 @@ export const projects = [
       "Lucide React",
     ],
     imgUrl: projImg4,
-    liveUrl: "https://github.com/Maryamalkurd/Dashboard/tree/main",
+    liveUrl: "https://maryamalkurd.github.io/Dashboard/",
     category: "first",
   },
 
