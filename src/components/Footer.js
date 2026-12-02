@@ -31,6 +31,7 @@ const contacts = [
 const links = [
   { label: "Home", to: "/#home" },
   { label: "Skills", to: "/#skills" },
+  { label: "Projects", to: "/#projects" },
   { label: "Experience", to: "/#experience" },
   { label: "Projects", to: "/#projects" },
   { label: "Contact", to: "/#connect" },
