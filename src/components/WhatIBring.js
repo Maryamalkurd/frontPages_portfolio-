@@ -3,13 +3,13 @@ import TrackVisibility from "react-on-screen";
 import { HashLink } from "react-router-hash-link";
 
 const services = [
-  "Full-stack web development",
-  "Frontend development",
-  "Responsive website development",
-  "Admin dashboards",
-  "REST API development + integration",
-  "E-commerce development",
-  "Maintenance + optimization",
+  "Full-stack web applications",
+  "REST API + backend architecture",
+  "Database design + integration",
+  "Authentication + user management",
+  "Interactive React interfaces",
+  "Admin dashboards + internal tools",
+  "Performance + code optimization",
 ];
 
 export const WhatIBring = () => (
