@@ -10,6 +10,7 @@ const services = [
   "Admin dashboards & business portals",
   "Authentication & user management systems",
   "E-commerce & third-party integrations",
+  "Business analytics & technical consulting",
   "Performance optimization & maintenance",
 ];
 
