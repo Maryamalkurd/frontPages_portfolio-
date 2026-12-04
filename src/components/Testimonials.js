@@ -2,39 +2,36 @@ import { useState } from "react";
 
 /*
  HOW TO EDIT:
- Replace the placeholder entries below with real feedback from your clients,
- managers or colleagues (ask for their permission first).
+ Add or change entries in the list below (ask for permission before
+ publishing someone's name).
 
  quote   : what they said
  name    : person's name
- role    : their job title
+ role    : their job title (optional)
  company : company / organisation (optional)
  project : related project (optional, shown as a tag)
 */
 const testimonials = [
   {
-    quote:
-      "Placeholder: Mariam turned our requirements into a clean, responsive website and delivered it on time. Communication was clear throughout the project.",
-    name: "Client Name",
-    role: "Project Manager",
-    company: "Company Name",
-    project: "Landing Page",
+    quote: "Fantastic engineer with a smart coding skill and ability.",
+    name: "Michael Castleman",
+    company: "Trackita Pty Ltd",
+    project: "Design System",
   },
   {
     quote:
-      "Placeholder: Her attention to detail on the dashboard was impressive. The interface is fast, easy to use and works well on every screen size.",
-    name: "Client Name",
-    role: "Product Owner",
-    company: "Company Name",
-    project: "Dashboard",
+      "I worked closely with Mariam on several front-end tasks where she translated complex designs into clean, accessible React interfaces. She was reliable, collaborative, and always focused on both visual quality and technical performance.",
+    name: "Ahmed Y.",
+    role: "UI/UX Designer",
+    project: "Front-End",
   },
   {
     quote:
-      "Placeholder: A reliable full-stack developer who picks up new tools quickly and writes code that is easy for the rest of the team to maintain.",
-    name: "Colleague Name",
-    role: "Senior Developer",
-    company: "Company Name",
-    project: "Full-Stack",
+      "Mariam played a key role in directing the team and leading daily operations to run smoothly across multiple countries. Her technical skills, clear communication, and reliable leadership significantly improved our workflows and overall efficiency.",
+    name: "Mohammed Y.",
+    role: "Manager",
+    company: "Frystmat MENA Foods AB",
+    project: "Operations",
   },
 ];
 
@@ -68,10 +65,7 @@ export const Testimonials = () => {
             <span className="tm-avatar">{initials(t.name)}</span>
             <span className="tm-who">
               <b>{t.name}</b>
-              <small>
-                {t.role}
-                {t.company ? ` · ${t.company}` : ""}
-              </small>
+              <small>{[t.role, t.company].filter(Boolean).join(" · ")}</small>
             </span>
             {t.project && <span className="tm-tag">{t.project}</span>}
           </figcaption>
