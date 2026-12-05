@@ -186,8 +186,6 @@ export const Experience = () => {
     el.scrollTo({ left: slides[index].offsetLeft, behavior: "smooth" });
   };
 
-  const pad = (n) => String(n).padStart(2, "0");
-
   return (
     <section className="sx" id="experience">
       <div className="container">
@@ -203,25 +201,16 @@ export const Experience = () => {
         </div>
 
         <div className="ex-ctl">
-          <div className="ex-dots-wrap">
-            <div className="ex-dots">
-              {jobs.map((job, i) => (
-                <button
-                  key={job.role}
-                  type="button"
-                  className={i === current ? "on" : ""}
-                  aria-label={`Go to ${job.role}`}
-                  onClick={() => goTo(i)}
-                />
-              ))}
-            </div>
-            <span className="ex-cnt">
-              {pad(current + 1)} / {pad(jobs.length)}
-            </span>
-          </div>
-          <div className="ex-arrows">
-            <button type="button" aria-label="Previous" onClick={() => goTo(current - 1)}>←</button>
-            <button type="button" aria-label="Next" onClick={() => goTo(current + 1)}>→</button>
+          <div className="ex-dots">
+            {jobs.map((job, i) => (
+              <button
+                key={job.role}
+                type="button"
+                className={i === current ? "on" : ""}
+                aria-label={`Show ${job.role}`}
+                onClick={() => goTo(i)}
+              />
+            ))}
           </div>
         </div>
 
