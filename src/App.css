@@ -2071,6 +2071,7 @@ select {
 .ex-ctl {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   margin: 22px 0 40px;
 }
 .ex-dots { display: flex; gap: 8px; }
@@ -2085,6 +2086,19 @@ select {
   transition: 0.25s;
 }
 .ex-dots button.on { width: 26px; border-radius: 6px; background: #AA367C; }
+.ex-arrows { display: flex; gap: 10px; }
+.ex-arrows button {
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+}
+.ex-arrows button:hover { background: #fff; color: #121212; }
 .ex-card.ex-edu { max-width: 560px; padding: 20px 24px; }
 @media (max-width: 600px) {
   .ex-slide .ex-card { padding: 22px; }
