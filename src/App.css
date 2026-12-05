@@ -1964,3 +1964,91 @@ select {
   .tm-author { flex-wrap: wrap; }
   .tm-tag { margin-left: 0; }
 }
+
+/************ Experience (one column, newest first) ************/
+.ex-tl {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-left: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.ex-tl::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.12);
+}
+.ex-item { position: relative; }
+.ex-dot {
+  position: absolute;
+  top: 24px;
+  left: -34px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #AA367C;
+  box-shadow: 0 0 0 4px #000;
+}
+.ex-card {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 20px 22px;
+  background: #0d0d14;
+}
+.ex-per {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #a9a9b8;
+}
+.ex-card h4 { margin: 6px 0 2px; font-size: 18px; font-weight: 600; text-align: left; }
+.ex-card h6 { margin: 0 0 12px; font-size: 14px; font-weight: 500; color: #c9a6ff; text-align: left; }
+.ex-card ul { margin: 0; padding-left: 18px; }
+.ex-card li { color: #a9a9b8; font-size: 14px; line-height: 1.55; margin-bottom: 6px; }
+.ex-co { font-weight: 600; color: #fff; border-bottom: 1px solid #AA367C; }
+.ex-more {
+  margin-top: 10px;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.12);
+}
+.ex-more h5 {
+  margin: 12px 0 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #fff;
+}
+.ex-more > :first-child h5 { margin-top: 0; }
+.ex-toggle {
+  margin-top: 12px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: #e05aa8;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.ex-toggle:hover { color: #fff; }
+.ex-edu { display: flex; align-items: center; gap: 16px; }
+.ex-edu h4 { margin: 0; }
+.ex-edu h6 { margin: 4px 0 0; }
+.ex-year {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-weight: 600;
+}
+@media (max-width: 600px) {
+  .ex-tl { padding-left: 22px; }
+  .ex-dot { left: -26px; }
+}
