@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef, useEffect, useCallback } from "react";
 
 /*
   Each job has:
@@ -81,7 +81,7 @@ const jobs = [
   },
 ];
 
-const JobCard = ({ job }) => {
+const JobCard = ({ job, isCurrent }) => {
   const [open, setOpen] = useState(false);
   const hasMore = job.more && job.more.length > 0;
   // When the details are grouped by client, they replace the short client lines
@@ -93,8 +93,7 @@ const JobCard = ({ job }) => {
       : job.visible;
 
   return (
-    <div className="ex-item">
-      <span className="ex-dot" />
+    <div className={isCurrent ? "ex-slide cur" : "ex-slide"}>
       <div className="ex-card">
         <span className="ex-per">{job.period}</span>
         <h4>{job.role}</h4>
@@ -149,32 +148,93 @@ const JobCard = ({ job }) => {
   );
 };
 
-export const Experience = () => (
-  <section className="sx" id="experience">
-    <div className="container">
-      <div className="sx-head">
-        <span>Experience</span>
-        <span>Work and education</span>
-      </div>
+export const Experience = () => {
+  const trackRef = useRef(null);
+  const [current, setCurrent] = useState(0);
 
-      <div className="ex-tl">
-        {jobs.map((job) => (
-          <JobCard key={job.role} job={job} />
-        ))}
+  // Work out which card is in view while the slider scrolls
+  const update = useCallback(() => {
+    const el = trackRef.current;
+    if (!el) return;
+    const slides = Array.from(el.children);
+    let best = 0;
+    let dist = Infinity;
+    slides.forEach((s, i) => {
+      const d = Math.abs(s.offsetLeft - el.scrollLeft);
+      if (d < dist) {
+        dist = d;
+        best = i;
+      }
+    });
+    if (el.scrollLeft + el.clientWidth >= el.scrollWidth - 4) {
+      best = slides.length - 1;
+    }
+    setCurrent(best);
+  }, []);
 
-        <div className="ex-item">
-          <span className="ex-dot" />
-          <div className="ex-card ex-edu">
-            <div className="ex-year">2024</div>
-            <div>
-              <h4>B.Sc. in Computer Systems Engineering</h4>
-              <h6>Al-Azhar University – Gaza</h6>
+  useEffect(() => {
+    update();
+    window.addEventListener("resize", update);
+    return () => window.removeEventListener("resize", update);
+  }, [update]);
+
+  const goTo = (i) => {
+    const el = trackRef.current;
+    if (!el) return;
+    const slides = Array.from(el.children);
+    const index = Math.max(0, Math.min(slides.length - 1, i));
+    el.scrollTo({ left: slides[index].offsetLeft, behavior: "smooth" });
+  };
+
+  const pad = (n) => String(n).padStart(2, "0");
+
+  return (
+    <section className="sx" id="experience">
+      <div className="container">
+        <div className="sx-head">
+          <span>Experience</span>
+          <span>Work and education</span>
+        </div>
+
+        <div className="ex-track" ref={trackRef} onScroll={update}>
+          {jobs.map((job, i) => (
+            <JobCard key={job.role} job={job} isCurrent={i === current} />
+          ))}
+        </div>
+
+        <div className="ex-ctl">
+          <div className="ex-dots-wrap">
+            <div className="ex-dots">
+              {jobs.map((job, i) => (
+                <button
+                  key={job.role}
+                  type="button"
+                  className={i === current ? "on" : ""}
+                  aria-label={`Go to ${job.role}`}
+                  onClick={() => goTo(i)}
+                />
+              ))}
             </div>
+            <span className="ex-cnt">
+              {pad(current + 1)} / {pad(jobs.length)}
+            </span>
+          </div>
+          <div className="ex-arrows">
+            <button type="button" aria-label="Previous" onClick={() => goTo(current - 1)}>←</button>
+            <button type="button" aria-label="Next" onClick={() => goTo(current + 1)}>→</button>
+          </div>
+        </div>
+
+        <div className="ex-card ex-edu">
+          <div className="ex-year">2024</div>
+          <div>
+            <h4>B.Sc. in Computer Systems Engineering</h4>
+            <h6>Al-Azhar University – Gaza</h6>
           </div>
         </div>
       </div>
-    </div>
-  </section>
-);
+    </section>
+  );
+};
 
 export default Experience;
