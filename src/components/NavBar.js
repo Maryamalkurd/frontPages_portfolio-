@@ -6,8 +6,8 @@ const RESUME_URL = "/Mariam_Alkurd_CV26.pdf"; // file lives in the public/ folde
 const links = [
   { id: "home", label: "Home" },
   { id: "skills", label: "Skills" },
-  { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
+  { id: "experience", label: "Experience" },
 ];
 
 export const NavBar = () => {
