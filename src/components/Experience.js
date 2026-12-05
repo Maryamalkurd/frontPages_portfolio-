@@ -212,6 +212,10 @@ export const Experience = () => {
               />
             ))}
           </div>
+          <div className="ex-arrows">
+            <button type="button" aria-label="Previous" onClick={() => goTo(current - 1)}>←</button>
+            <button type="button" aria-label="Next" onClick={() => goTo(current + 1)}>→</button>
+          </div>
         </div>
 
         <div className="ex-card ex-edu">
