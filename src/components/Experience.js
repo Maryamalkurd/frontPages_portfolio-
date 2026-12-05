@@ -84,6 +84,13 @@ const jobs = [
 const JobCard = ({ job }) => {
   const [open, setOpen] = useState(false);
   const hasMore = job.more && job.more.length > 0;
+  // When the details are grouped by client, they replace the short client lines
+  // (so the clients are not shown twice).
+  const hasGroups = hasMore && job.more.some((m) => typeof m !== "string");
+  const shownPoints =
+    open && hasGroups
+      ? job.visible.filter((pt) => typeof pt === "string")
+      : job.visible;
 
   return (
     <div className="ex-item">
@@ -94,7 +101,7 @@ const JobCard = ({ job }) => {
         <h6>{job.company}</h6>
 
         <ul>
-          {job.visible.map((pt, i) =>
+          {shownPoints.map((pt, i) =>
             typeof pt === "string" ? (
               <li key={i}>{pt}</li>
             ) : (
