@@ -34,7 +34,7 @@ const jobs = [
       {
         title: "Jade Rune Publishing",
         items: [
-          "Designed and deployed a web application using React.js, Express.js, and PostgreSQL for an independent publisher promoting world literature, featuring emerging talent in English and Spanish speaking writers.",
+          "Designed and deployed a web application using React.js, Express.js, and PostgreSQL for an independent publisher promoting world literature, showcasing emerging English and Spanish speaking writers.",
           "Enhanced platform functionality and user experience to support the publication of 10,000+ emerging writers, contributing to a 25% increase in inquiries and growth to 2,000+ monthly transactions.",
         ],
       },
@@ -60,7 +60,7 @@ const jobs = [
     period: "Oct 2021 – Apr 2024",
     visible: [
       "Reduced reporting and performance tracking time by 50% by developing custom Zoho Books workflows and a CRM function featuring an employee-facing UI to automate report generation, supporting a 10-person team across Turkey, Sweden, and the UAE.",
-      "Kept international clients updated on ~30 cargo shipments each month to avoid port charges of $300+ USD per day for each late shipment, by following up with suppliers, sending prompt status updates, and reporting operations to management.",
+      "Kept international clients updated on 30 cargo shipments each month to avoid port charges of $300+ USD per day for each late shipment, by following up with suppliers, sending prompt status updates, and reporting operations to management.",
     ],
     more: [
       "Trained and managed new employees, in person and remotely, by leading onboarding on company systems and workflows.",
@@ -72,7 +72,7 @@ const jobs = [
     period: "May 2021 – Sep 2021",
     visible: [
       "Designed and developed 3+ high-converting landing pages for Google and Meta Ads campaigns by translating Figma and Adobe XD designs into responsive React.js interfaces, generating 12,000+ user clicks during campaign periods while ensuring cross-browser compatibility and WCAG-aligned accessibility.",
-      "Developed a scalable business management dashboard in React and TypeScript with Super Admin and unlimited user accounts, role-based access control, authentication handling 15,000+ requests, and file management supporting 1,000+ uploads.",
+      "Developed a scalable business management dashboard in React.js and TypeScript with Super Admin and unlimited user accounts, role-based access control, authentication handling 15,000+ requests, and file management supporting 1,000+ uploads.",
     ],
     more: [
       "Integrated three interactive analytical charts to track business production and month-over-month performance, which visualized a 60% increase in business growth and improved operational visibility and management reporting.",
