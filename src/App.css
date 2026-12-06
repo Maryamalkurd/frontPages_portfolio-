@@ -2327,3 +2327,10 @@ html[data-theme="light"] .sn-theme {
   color: var(--lt-ink);
 }
 html[data-theme="light"] .sn-theme:hover { background: var(--lt-ink); color: #fff; }
+
+/************ Experience: client headings and education list ************/
+.ex-client { margin-top: 14px; }
+.ex-clienthead { margin: 0 0 6px; font-size: 14px; color: #a9a9b8; text-align: left; }
+.ex-edu-list { display: flex; flex-direction: column; gap: 14px; max-width: 560px; }
+.ex-edu-list .ex-card.ex-edu { max-width: none; }
+html[data-theme="light"] .ex-clienthead { color: var(--lt-mut); }
