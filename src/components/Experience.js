@@ -6,8 +6,7 @@ import { useState, useRef, useEffect, useCallback } from "react";
   - intro        : optional opening bullet
   - clients      : optional list of { name, place, items } (freelance clients)
   - points       : plain bullets
-  - visibleCount : how many points are shown before "Show more"
-  Clients show their first bullet by default and all bullets after "Show more".
+  Everything is shown; the cards slide sideways.
 */
 const jobs = [
   {
@@ -52,7 +51,6 @@ const jobs = [
       "Kept international clients updated on 30 cargo shipments each month to avoid port charges of $300+ USD per day for each late shipment, by following up with suppliers, sending prompt status updates, and reporting operations to management.",
       "Trained and managed new employees, in person and remotely, by leading onboarding on company systems and workflows.",
     ],
-    visibleCount: 2,
   },
   {
     role: "Front-End Developer",
@@ -64,7 +62,6 @@ const jobs = [
       "Integrated three interactive analytical charts to track business production and month-over-month performance, which visualized a 60% increase in business growth and improved operational visibility and management reporting.",
       "Built an e-commerce front end with product catalogs, shopping carts, and one-step checkout integrated with PayPal and Stripe, supporting a platform generating $50,000+ USD in monthly revenue.",
     ],
-    visibleCount: 2,
   },
 ];
 
@@ -89,16 +86,8 @@ const education = [
 ];
 
 const JobCard = ({ job, isCurrent }) => {
-  const [open, setOpen] = useState(false);
   const points = job.points || [];
   const clients = job.clients || [];
-  const visibleCount = job.visibleCount ?? points.length;
-
-  const hiddenPoints = points.length > visibleCount;
-  const hiddenClientItems = clients.some((c) => c.items.length > 1);
-  const hasMore = hiddenPoints || hiddenClientItems;
-
-  const shownPoints = open ? points : points.slice(0, visibleCount);
 
   return (
     <div className={isCurrent ? "ex-slide cur" : "ex-slide"}>
@@ -119,30 +108,19 @@ const JobCard = ({ job, isCurrent }) => {
               <span className="ex-co">{c.name}</span> | {c.place}
             </p>
             <ul>
-              {(open ? c.items : c.items.slice(0, 1)).map((it, i) => (
+              {c.items.map((it, i) => (
                 <li key={i}>{it}</li>
               ))}
             </ul>
           </div>
         ))}
 
-        {shownPoints.length > 0 && (
+        {points.length > 0 && (
           <ul>
-            {shownPoints.map((pt, i) => (
+            {points.map((pt, i) => (
               <li key={i}>{pt}</li>
             ))}
           </ul>
-        )}
-
-        {hasMore && (
-          <button
-            type="button"
-            className="ex-toggle"
-            aria-expanded={open}
-            onClick={() => setOpen(!open)}
-          >
-            {open ? "Show less" : "Show more"}
-          </button>
         )}
       </div>
     </div>
