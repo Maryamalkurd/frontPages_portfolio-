@@ -31,10 +31,10 @@ export const projects = [
     id: 1,
     title: "Nearby Application",
     description:
-      "Full-stack marketplace with real-time chat + secure payment checkout",
+      "Full-stack local marketplace with real-time messaging, secure payments, Google authentication, and an AI support chatbot.",
     overview:
-      "A user-to-user marketplace that connects buyers and sellers, allowing them to browse listings, publish ads, communicate in real time, exchange products or services, and complete transactions through an integrated payment checkout.",
-    tech: ["React Js", "Express Js", "PostgreSQL"],
+      "Nearby is a user-to-user marketplace designed to make local buying and selling simpler and safer. Users can browse listings, post ads, chat in real time, and complete transactions through a secure Stripe checkout.To improve the experience, the platform includes Google OAuth for fast and secure sign-in, and an AI-powered chatbot that helps users get instant answers about orders, payments, posting ads, and platform rules which reducing the need for manual support and solving common user questions automatically.",
+    tech: ["React Js", "Express Js", "PostgreSQL","RAG"],
     imgUrl: projImg1,
     repoUrl: "https://github.com/Maryamalkurd/kijijiCanda-copy",
     category: "second",
